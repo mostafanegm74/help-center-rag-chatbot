@@ -1,0 +1,4 @@
+# LLM answers with Claude (RAG_GENERATOR=claude)
+anthropic>=0.70
+# Pretrained embeddings (RAG_EMBEDDER=sentence-transformers); downloads a model on first run
+sentence-transformers>=3.0

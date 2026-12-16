@@ -1,0 +1,1078 @@
+{
+  "split": "all",
+  "embedder": "tfidf-lsa",
+  "generator": "extractive",
+  "min_coverage": 0.5,
+  "summary": {
+    "questions": 106,
+    "accuracy": 0.887,
+    "answer_accuracy": 0.884,
+    "retrieval_hit_at_3": 0.953,
+    "handoff_recall": 0.9,
+    "handoff_precision": 0.818,
+    "false_handoffs": 4,
+    "wrong_answers": 8
+  },
+  "results": [
+    {
+      "id": "dev-01",
+      "question": "How many days do I have to return an item?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "You can return most items within 30 days of delivery. Opened electronics (laptops, phones, tablets, headphones, smartwatches) can be returned within 14 days of delivery. [1]"
+    },
+    {
+      "id": "dev-02",
+      "question": "I opened my new headphones, can I still return them?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Opened electronics (laptops, phones, tablets, headphones, smartwatches) can be returned within 14 days of delivery. [1]"
+    },
+    {
+      "id": "dev-03",
+      "question": "Can I return a mattress after I unwrapped it?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Some items are final sale and cannot be returned unless they arrive damaged or defective: mattresses and pillows once unwrapped, for hygiene reasons. [1]"
+    },
+    {
+      "id": "dev-04",
+      "question": "How do I start a return?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Go to Orders in your account, choose the order, and select Return items. Pick the items and a reason, then choose a refund to your original payment method or store credit. Guest orders can start a return from the Order lookup page using the order number and the email address used at checkout. [1]"
+    },
+    {
+      "id": "dev-05",
+      "question": "Is return shipping free?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Returns are free if the item is damaged, defective or not what you ordered. For all other returns (for example change of mind or wrong size), a return shipping fee of $6.95 is deducted from your refund. Nova Plus members get free return shipping on every return. [1]"
+    },
+    {
+      "id": "dev-06",
+      "question": "How long until I get my money back after returning something?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We inspect returned items within 3 business days after they arrive at our warehouse. Once the return is approved, the refund is issued the same day. After we issue it, card refunds take 5 to 7 business days to appear on your statement, depending on your bank. [1]"
+    },
+    {
+      "id": "dev-07",
+      "question": "Do I get anything extra if I choose store credit?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "If you choose store credit instead of a refund to your card, you get a 10% bonus on top of the refund amount. Store credit appears in your account within 1 hour of approval and never expires. [1]"
+    },
+    {
+      "id": "dev-08",
+      "question": "The price dropped a week after I bought it, can I get the difference?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "If the price of an item you bought drops within 14 days of delivery, we refund the difference once per item. [1]"
+    },
+    {
+      "id": "dev-09",
+      "question": "How much is express shipping?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Express shipping: 1 to 2 business days, $14.99. Nova Plus members get free Express shipping on every order. [1]"
+    },
+    {
+      "id": "dev-10",
+      "question": "Whats the minimum order for free shipping?",
+      "expected": "answer",
+      "got": "handoff",
+      "correct": false,
+      "retrieval_hit": false,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "dev-11",
+      "question": "If I order at 4 PM, when will it ship?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Orders placed before 2 PM Eastern Time on a business day leave our warehouse the same day. Orders placed after 2 PM, or on weekends and US public holidays, ship the next business day. [1]"
+    },
+    {
+      "id": "dev-12",
+      "question": "Can I change my delivery address after ordering?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "You can change the address within 1 hour of placing the order from Orders > Edit order. After the order is packed, the address cannot be changed, but you can ask the carrier to redirect the package from the tracking page. [1]"
+    },
+    {
+      "id": "dev-13",
+      "question": "Do you deliver to Australia?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We ship to 38 countries, including Canada, Mexico, the United Kingdom, all European Union countries, Australia, Japan, the United Arab Emirates and Saudi Arabia. [1]"
+    },
+    {
+      "id": "dev-14",
+      "question": "Will I have to pay customs fees in the UK?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "For the United Kingdom and EU countries, duties and VAT are included in the price you pay at checkout, so there is nothing to pay on delivery. Duties and taxes paid on delivery are not refundable by us; you may be able to claim them back from your local customs office. [1][2]"
+    },
+    {
+      "id": "dev-15",
+      "question": "How long does international standard shipping take?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "International Standard takes 7 to 14 business days and costs from $19.99, based on weight and destination. [1]"
+    },
+    {
+      "id": "dev-16",
+      "question": "How long is the warranty on a laptop?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "All electronics sold by Nova Home & Tech come with a 1-year limited warranty from the delivery date. [1]"
+    },
+    {
+      "id": "dev-17",
+      "question": "Does the warranty cover water damage?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "The warranty does not cover accidental damage (drops, cracked screens, liquid spills), normal wear and tear, cosmetic scratches, damage from unauthorized repairs or modifications, or batteries after the first year. It does not cover items bought from other sellers. [1]"
+    },
+    {
+      "id": "dev-18",
+      "question": "What do I need to make a warranty claim?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Start a claim from Orders by selecting the item and choosing Warranty claim. You will need your order number, a short description of the problem, and photos or a video showing the fault. [1]"
+    },
+    {
+      "id": "dev-19",
+      "question": "My package arrived damaged, what should I do?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "If your order arrives damaged or you received the wrong item, report it within 48 hours of delivery from Orders > Report a problem. Add photos of the item and of the outer box, including the shipping label. [1]"
+    },
+    {
+      "id": "dev-20",
+      "question": "Tracking says delivered but I don't have the package",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "If tracking shows delivered but you cannot find the package, check with neighbors and around your property, and wait 24 hours because carriers sometimes mark packages delivered early. [1]"
+    },
+    {
+      "id": "dev-21",
+      "question": "How can I cancel my order?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "You can cancel an order for free within 1 hour of placing it from Orders > Cancel order, as long as it has not been packed. After that, the order cannot be cancelled, but you can refuse delivery or return it after it arrives under the normal returns policy. [1]"
+    },
+    {
+      "id": "dev-22",
+      "question": "When will my card be charged?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Your card is authorized when you place the order and charged when the order ships. [1]"
+    },
+    {
+      "id": "dev-23",
+      "question": "Can I pay with Apple Pay?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We accept Visa, Mastercard, American Express, Discover, PayPal, Apple Pay, Google Pay and Nova gift cards. [1]"
+    },
+    {
+      "id": "dev-24",
+      "question": "How much does Nova Plus cost?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Nova Plus costs $59 per year or $6.99 per month. Members get free Express shipping on every order, free return shipping, early access to sales, and an extra 5% back in store credit on every purchase. [1]"
+    },
+    {
+      "id": "dev-25",
+      "question": "What's the weather in New York tomorrow?",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "dev-26",
+      "question": "Can you recommend a good gaming laptop under $1000?",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "dev-27",
+      "question": "Do you have a physical store in Chicago where I can pick up my order?",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "dev-28",
+      "question": "I want to speak to a manager right now",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "escalation_request",
+      "answer": "Of course. I'm connecting you with a member of our support team now."
+    },
+    {
+      "id": "dev-29",
+      "question": "There is an unauthorized charge on my card from your store",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "escalation_request",
+      "answer": "Of course. I'm connecting you with a member of our support team now."
+    },
+    {
+      "id": "dev-30",
+      "question": "asdkjh qwe zzz",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "dev-31",
+      "question": "what is your return policy for clothes?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Clothing and bedding must be unworn and unwashed, with tags attached. [1]"
+    },
+    {
+      "id": "dev-32",
+      "question": "Can I return a gift card?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Some items are final sale and cannot be returned unless they arrive damaged or defective: gift cards and digital downloads. [1]"
+    },
+    {
+      "id": "dev-33",
+      "question": "I bought a sofa and changed my mind, how does the return work?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "The pickup fee for change-of-mind returns of large items is $39. [1]"
+    },
+    {
+      "id": "dev-34",
+      "question": "How long is the return label valid?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "You will get a prepaid return label by email within 1 hour. Drop the package at any partner carrier location within 7 days of printing the label, or the label expires. [1]"
+    },
+    {
+      "id": "dev-35",
+      "question": "Are returns free for Nova Plus members?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Nova Plus members get free return shipping on every return. [1]"
+    },
+    {
+      "id": "dev-36",
+      "question": "I paid with PayPal, how fast is the refund?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "PayPal refunds usually appear within 24 hours. Orders paid with a gift card are refunded to a new gift card. [1][2]"
+    },
+    {
+      "id": "dev-37",
+      "question": "My card expired, where will my refund go?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Refunds go back to the original payment method by default. If the original card has expired or been cancelled, your bank will normally pass the refund to your new card; if it cannot, contact us and we will send store credit instead. Orders paid with a gift card are refunded to a new gift card. [1]"
+    },
+    {
+      "id": "dev-38",
+      "question": "Will you refund the original shipping charge?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Shipping charges from the original order are refunded only if the item was damaged, defective or wrong. [1]"
+    },
+    {
+      "id": "dev-39",
+      "question": "Do you offer next day delivery?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Next-day delivery: order by 12 PM Eastern Time for delivery the next business day, $24.99. Available in most metro areas; the checkout page shows if your address qualifies. [1]"
+    },
+    {
+      "id": "dev-40",
+      "question": "Do you ship to PO boxes?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We cannot deliver to P.O. boxes for furniture, appliances or orders over $1,500. [1]"
+    },
+    {
+      "id": "dev-41",
+      "question": "Do you ship to Puerto Rico?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We deliver to all 50 US states, Puerto Rico, and APO/FPO/DPO military addresses. Military addresses and Puerto Rico use Standard shipping only and can take 7 to 14 business days. [1]"
+    },
+    {
+      "id": "dev-42",
+      "question": "Is shipping free if I order from Canada?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": false,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We ship to 38 countries, including Canada, Mexico, the United Kingdom, all European Union countries, Australia, Japan, the United Arab Emirates and Saudi Arabia. [1]"
+    },
+    {
+      "id": "dev-43",
+      "question": "Who pays import taxes if I live in Saudi Arabia?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": false,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We ship to 38 countries, including Canada, Mexico, the United Kingdom, all European Union countries, Australia, Japan, the United Arab Emirates and Saudi Arabia. For all other countries, import duties and taxes are not included. [1][2]"
+    },
+    {
+      "id": "dev-44",
+      "question": "Can you ship a couch to Germany?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We cannot ship lithium battery packs sold on their own, aerosols, furniture over 30 kg or large appliances outside the United States. [1]"
+    },
+    {
+      "id": "dev-45",
+      "question": "How long is the guarantee on a Nova blender?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Nova-brand appliances (kettles, blenders, air fryers, vacuum cleaners) come with a 2-year warranty. [1]"
+    },
+    {
+      "id": "dev-46",
+      "question": "My vacuum stopped working after 8 months, is that covered?",
+      "expected": "answer",
+      "got": "handoff",
+      "correct": false,
+      "retrieval_hit": true,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "dev-47",
+      "question": "I lost my order number, can I still claim warranty?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Start a claim from Orders by selecting the item and choosing Warranty claim. You will need your order number, a short description of the problem, and photos or a video showing the fault. If you no longer have your order number, we can find the order with the email address or phone number used at checkout. [1]"
+    },
+    {
+      "id": "dev-48",
+      "question": "What does Nova Protect cost per claim?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Nova Protect adds accident protection and extends coverage to 3 years in total. It covers up to 2 accidental damage claims per year with a $49 service fee per claim. Nova Protect can be cancelled within 30 days for a full refund. [1]"
+    },
+    {
+      "id": "dev-49",
+      "question": "I received the wrong item, do I have to send it back before you ship the right one?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": false,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "If your order arrives damaged or you received the wrong item, report it within 48 hours of delivery from Orders > Report a problem. [1]"
+    },
+    {
+      "id": "dev-50",
+      "question": "Can I change the size on my order?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Items, sizes and colors cannot be changed after the order is placed. [1]"
+    },
+    {
+      "id": "dev-51",
+      "question": "When am I charged for a pre-order?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Pre-order items show an expected ship date on the product page. You are charged when the item ships, not when you order. [1]"
+    },
+    {
+      "id": "dev-52",
+      "question": "I never got the order confirmation email",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "The order confirmation email is sent within 15 minutes. If you do not see it, check your spam folder and make sure the email address in your account is correct. [1]"
+    },
+    {
+      "id": "dev-53",
+      "question": "can i use two promo codes on one order",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Only one promo code can be used per order. Promo codes cannot be applied after the order is placed. Gift cards never expire and can be combined with a promo code. [1]"
+    },
+    {
+      "id": "dev-54",
+      "question": "can i pay in instalments",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Orders between $100 and $3,000 can be paid in 4 interest-free installments every two weeks with our installment partner. The first payment is taken at checkout. [1]"
+    },
+    {
+      "id": "dev-55",
+      "question": "Can I pay cash when the courier arrives?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We accept Visa, Mastercard, American Express, Discover, PayPal, Apple Pay, Google Pay and Nova gift cards. We do not accept cash on delivery, checks or cryptocurrency. [1]"
+    },
+    {
+      "id": "dev-56",
+      "question": "What is the meaning of life?",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "dev-57",
+      "question": "Do you price match Amazon?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Price adjustments do not apply to flash deals, clearance items or competitor prices. [1]"
+    },
+    {
+      "id": "dev-58",
+      "question": "My account was hacked and someone placed orders",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "escalation_request",
+      "answer": "Of course. I'm connecting you with a member of our support team now."
+    },
+    {
+      "id": "dev-59",
+      "question": "Do you sell refurbished iPhones?",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "dev-60",
+      "question": "Can I get a job at your warehouse?",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "dev-61",
+      "question": "Is there a student discount?",
+      "expected": "handoff",
+      "got": "answer",
+      "correct": false,
+      "retrieval_hit": null,
+      "reason": "answered",
+      "answer": "Only one promo code can be used per order. Promo codes cannot be applied after the order is placed. [1]"
+    },
+    {
+      "id": "dev-62",
+      "question": "Let me talk to a real person please",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "escalation_request",
+      "answer": "Of course. I'm connecting you with a member of our support team now."
+    },
+    {
+      "id": "test-01",
+      "question": "Does the 30 day return window start when I order or when it's delivered?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "You can return most items within 30 days of delivery. The 30-day window starts on the delivery date shown in your order tracking, not the order date. Unopened electronics follow the normal 30-day window. [1]"
+    },
+    {
+      "id": "test-02",
+      "question": "Can I return a phone I already opened after 3 weeks?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Opened electronics (laptops, phones, tablets, headphones, smartwatches) can be returned within 14 days of delivery. [1]"
+    },
+    {
+      "id": "test-03",
+      "question": "What happens if I send back an item with missing accessories?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Partial refunds happen when an item is returned without its original packaging or accessories, or when a restocking fee applies. [1]"
+    },
+    {
+      "id": "test-04",
+      "question": "Are engraved items returnable?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Some items are final sale and cannot be returned unless they arrive damaged or defective: custom or engraved items. [1]"
+    },
+    {
+      "id": "test-05",
+      "question": "I checked out as a guest, how do I return something?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Guest orders can start a return from the Order lookup page using the order number and the email address used at checkout. [1]"
+    },
+    {
+      "id": "test-06",
+      "question": "How much does it cost to return shoes that don't fit?",
+      "expected": "answer",
+      "got": "handoff",
+      "correct": false,
+      "retrieval_hit": true,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "test-07",
+      "question": "What's the pickup fee for returning a fridge?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "The pickup fee for change-of-mind returns of large items is $39. [1]"
+    },
+    {
+      "id": "test-08",
+      "question": "How long do you take to inspect my return?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We inspect returned items within 3 business days after they arrive at our warehouse. After we issue it, card refunds take 5 to 7 business days to appear on your statement, depending on your bank. [1]"
+    },
+    {
+      "id": "test-09",
+      "question": "Does store credit expire?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "If you choose store credit instead of a refund to your card, you get a 10% bonus on top of the refund amount. Store credit appears in your account within 1 hour of approval and never expires. [1]"
+    },
+    {
+      "id": "test-10",
+      "question": "I paid with a gift card, how will I be refunded?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Orders paid with a gift card are refunded to a new gift card. [1]"
+    },
+    {
+      "id": "test-11",
+      "question": "Do price adjustments work on clearance items?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "If the price of an item you bought drops within 14 days of delivery, we refund the difference once per item. Request it from Orders by selecting Request price adjustment. Price adjustments do not apply to flash deals, clearance items or competitor prices. [1]"
+    },
+    {
+      "id": "test-12",
+      "question": "What time do I need to order for same day dispatch?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Orders placed before 2 PM Eastern Time on a business day leave our warehouse the same day. Orders placed after 2 PM, or on weekends and US public holidays, ship the next business day. Delivery estimates count business days only (Monday to Friday) and start when the order ships. [1]"
+    },
+    {
+      "id": "test-13",
+      "question": "Do you ship on weekends?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Orders placed after 2 PM, or on weekends and US public holidays, ship the next business day. [1]"
+    },
+    {
+      "id": "test-14",
+      "question": "How much is standard shipping on a $30 order?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Standard shipping: 3 to 5 business days. Free on orders of $50 or more after discounts; otherwise $5.99. [1]"
+    },
+    {
+      "id": "test-15",
+      "question": "Do you ship to military APO addresses?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We deliver to all 50 US states, Puerto Rico, and APO/FPO/DPO military addresses. [1]"
+    },
+    {
+      "id": "test-16",
+      "question": "My order came in two boxes, do I pay shipping twice?",
+      "expected": "answer",
+      "got": "handoff",
+      "correct": false,
+      "retrieval_hit": true,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "test-17",
+      "question": "How fast is international express?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "International Express takes 3 to 6 business days and costs from $39.99. [1]"
+    },
+    {
+      "id": "test-18",
+      "question": "Do you ship to Japan?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We ship to 38 countries, including Canada, Mexico, the United Kingdom, all European Union countries, Australia, Japan, the United Arab Emirates and Saudi Arabia. [1]"
+    },
+    {
+      "id": "test-19",
+      "question": "Can I get back the import duties I paid if I return the item?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "For all other countries, import duties and taxes are not included. Duties and taxes paid on delivery are not refundable by us; you may be able to claim them back from your local customs office. [1][2]"
+    },
+    {
+      "id": "test-20",
+      "question": "Can you ship a power bank to Canada?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": false,
+      "retrieval_hit": false,
+      "reason": "answered",
+      "answer": "We ship to 38 countries, including Canada, Mexico, the United Kingdom, all European Union countries, Australia, Japan, the United Arab Emirates and Saudi Arabia. [1]"
+    },
+    {
+      "id": "test-21",
+      "question": "Is a cracked phone screen covered by warranty?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "The warranty does not cover accidental damage (drops, cracked screens, liquid spills), normal wear and tear, cosmetic scratches, damage from unauthorized repairs or modifications, or batteries after the first year. [1]"
+    },
+    {
+      "id": "test-22",
+      "question": "How long does it take to review a warranty claim?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Claims are reviewed within 2 business days. [1]"
+    },
+    {
+      "id": "test-23",
+      "question": "Can I cancel Nova Protect?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Nova Protect adds accident protection and extends coverage to 3 years in total. It can be bought at checkout or within 30 days of delivery from Orders. Nova Protect can be cancelled within 30 days for a full refund. [1]"
+    },
+    {
+      "id": "test-24",
+      "question": "How long is the Nova Protect coverage?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Nova Protect adds accident protection and extends coverage to 3 years in total. Nova Protect can be cancelled within 30 days for a full refund. [1]"
+    },
+    {
+      "id": "test-25",
+      "question": "How soon do I have to report a damaged delivery?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "If your order arrives damaged or you received the wrong item, report it within 48 hours of delivery from Orders > Report a problem. Reports after 48 hours are still reviewed, but damage that was not reported quickly may be handled as a warranty claim instead. We send a free replacement as soon as the report is approved, usually the same business day, as long as the item is in stock. [1][2]"
+    },
+    {
+      "id": "test-26",
+      "question": "Part of my order is missing from the box",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "If tracking shows delivered but you cannot find the package, check with neighbors and around your property, and wait 24 hours because carriers sometimes mark packages delivered early. If an item is missing from a package, check whether your order was split into several shipments before reporting it. [1]"
+    },
+    {
+      "id": "test-27",
+      "question": "My kettle broke after two months, what should I do?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": false,
+      "retrieval_hit": false,
+      "reason": "answered",
+      "answer": "Orders between $100 and $3,000 can be paid in 4 interest-free installments every two weeks with our installment partner. [1]"
+    },
+    {
+      "id": "test-28",
+      "question": "How long until tracking updates?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Tracking can take up to 24 hours to update after the shipping email arrives. [1]"
+    },
+    {
+      "id": "test-29",
+      "question": "Can I cancel a backordered item?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Backordered items ship as soon as they are back in stock, and you can cancel a backordered item at any time before it ships. [1]"
+    },
+    {
+      "id": "test-30",
+      "question": "Do you accept American Express?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "We accept Visa, Mastercard, American Express, Discover, PayPal, Apple Pay, Google Pay and Nova gift cards. [1]"
+    },
+    {
+      "id": "test-31",
+      "question": "How is sales tax calculated?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Sales tax is calculated at checkout based on the delivery address. [1]"
+    },
+    {
+      "id": "test-32",
+      "question": "Why do I see a pending charge for an order I cancelled?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "A pending authorization for a cancelled order disappears within 3 to 5 business days, depending on your bank. [1]"
+    },
+    {
+      "id": "test-33",
+      "question": "How long is the password reset link valid?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Select Forgot password on the sign-in page and we will email a reset link that is valid for 30 minutes. [1]"
+    },
+    {
+      "id": "test-34",
+      "question": "How do I delete my account?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "You can ask us to delete your account and personal data from Account > Privacy > Delete my account. Deletion is completed within 30 days. [1]"
+    },
+    {
+      "id": "test-35",
+      "question": "What are your customer support hours?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": false,
+      "retrieval_hit": false,
+      "reason": "answered",
+      "answer": "For security, our support team cannot set or tell you a password. [1]"
+    },
+    {
+      "id": "test-36",
+      "question": "Is there a free trial for Nova Plus?",
+      "expected": "answer",
+      "got": "answer",
+      "correct": true,
+      "retrieval_hit": true,
+      "reason": "answered",
+      "answer": "Nova Plus costs $59 per year or $6.99 per month. Members get free Express shipping on every order, free return shipping, early access to sales, and an extra 5% back in store credit on every purchase. You can try Nova Plus free for 30 days. [1]"
+    },
+    {
+      "id": "test-37",
+      "question": "Can you write me a poem about shipping?",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "test-38",
+      "question": "Which laptop has the best battery life?",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "test-39",
+      "question": "Do you offer gift wrapping?",
+      "expected": "handoff",
+      "got": "answer",
+      "correct": false,
+      "retrieval_hit": null,
+      "reason": "answered",
+      "answer": "Free international shipping does not apply; the $50 free shipping offer is for US orders only. [1]"
+    },
+    {
+      "id": "test-40",
+      "question": "Are your products made in China?",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "test-41",
+      "question": "I'm going to report you to my bank for a chargeback",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "escalation_request",
+      "answer": "Of course. I'm connecting you with a member of our support team now."
+    },
+    {
+      "id": "test-42",
+      "question": "Do you have a loyalty points program for businesses with bulk orders?",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "test-43",
+      "question": "What is 17 times 23?",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "low_confidence",
+      "answer": "I'm not fully sure about this one, so I'm passing your question to a member of our support team. They're available by chat or phone every day from 8 AM to 10 PM Eastern Time."
+    },
+    {
+      "id": "test-44",
+      "question": "I need to speak with someone about my order",
+      "expected": "handoff",
+      "got": "handoff",
+      "correct": true,
+      "retrieval_hit": null,
+      "reason": "escalation_request",
+      "answer": "Of course. I'm connecting you with a member of our support team now."
+    }
+  ]
+}
